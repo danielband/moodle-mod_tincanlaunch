@@ -487,6 +487,7 @@ function tincanlaunch_pluginfile($course, $cm, $context, $filearea, $args, $forc
 
     if ($filearea === 'content') {
         $lifetime = null;
+        $options['dontforcesvgdownload'] = true;
     } else if ($filearea === 'package') {
         $lifetime = 0; // No caching here.
     } else {
