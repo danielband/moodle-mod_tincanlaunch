@@ -82,8 +82,8 @@ foreach ($tincanlaunchs as $tincanlaunch) {
         $completionrequirements .= $description;
     }
 
-    if ($tincanlaunch->tincanexpiry > 0) {
-        $description = get_string('completiondetail:completionexpirydesc', 'tincanlaunch', $tincanlaunch->tincanexpiry);
+    if ($tincanverbid != '' && $tincanlaunch->tincanexpiry > 0) {
+        $description = get_string('completiondetail:completionexpirydesc', 'tincanlaunch', (int) $tincanlaunch->tincanexpiry);
         $completionrequirements .= '<br/>' . $description;
     }
 
